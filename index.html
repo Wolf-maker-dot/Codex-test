@@ -1,17 +1,103 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My First Website</title>
+  <title>Coach Yury — Basketball Player Development</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
-<body>
-  <main class="welcome">
-    <h1>My First Website</h1>
-    <button id="hello-button" type="button">Hello</button>
-    <p id="welcome-message" class="message" role="status"></p>
+<body id="home">
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#home">
+        <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true">
+          <circle cx="20" cy="20" r="19" fill="#ff7526"/>
+          <path transform="rotate(32 20 20)" stroke="#061426" stroke-width="2.4" fill="none"
+            d="M20 1V39 M1 20H39 M7 6Q20 20 7 34 M33 6Q20 20 33 34"/>
+        </svg>
+        Coach <span>Yury</span>
+      </a>
+      <nav aria-label="Main">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="tag">Train with Coach Yury</p>
+        <h1>Basketball<br>Player<br><span>Development</span></h1>
+        <p>Build sharper skills, read the court and play with confidence through personalized basketball coaching.</p>
+        <a class="button" href="#programs">Explore Programs <b aria-hidden="true">→</b></a>
+      </div>
+      <img src="player.png" alt="Basketball player driving forward with the ball">
+    </section>
+
+    <section id="about" class="wrap split">
+      <!-- Замените этот div на <img class="portrait" src="coach.jpg" alt="Coach Yury"> -->
+      <div class="portrait">
+        <svg width="66" height="66" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true">
+          <circle cx="32" cy="19" r="12"/>
+          <path d="M9 58a23 21 0 0 1 46 0"/>
+        </svg>
+        Coach Yury
+      </div>
+      <div>
+        <p class="tag">About Me</p>
+        <h2>I'm Coach <span>Yury</span></h2>
+        <p>I help basketball players connect what they practice to what happens in a game.</p>
+        <p>We start with your goals, pick one skill to focus on and test it in game situations. After each session, you’ll know what to practice next.</p>
+      </div>
+    </section>
+
+    <section id="programs">
+      <div class="wrap">
+        <p class="tag">Training options</p>
+        <h2>Programs</h2>
+        <div class="cards">
+          <article>
+            <span>01</span>
+            <h3>Individual Skills Training</h3>
+            <p>Work one-on-one on footwork, ball handling and shooting, with feedback on each drill.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Basketball IQ</h3>
+            <p>Learn to spot open teammates, read defenders and decide when to pass, drive or shoot.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Player Development Mentorship</h3>
+            <p>Set goals for the season, build a weekly practice plan and review your progress together.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="wrap split">
+      <div>
+        <p class="tag">Contact</p>
+        <h2>Get in <span>touch</span></h2>
+        <p>What would you like to improve in your game?</p>
+        <p>Demo form only. Messages are not sent or saved.</p>
+      </div>
+      <form>
+        <label>Name <input type="text" autocomplete="name" required></label>
+        <label>Email <input type="email" autocomplete="email" required></label>
+        <label>Message <textarea rows="4" required></textarea></label>
+        <button class="button" type="submit">Try demo <b aria-hidden="true">→</b></button>
+        <p role="status"></p>
+      </form>
+    </section>
   </main>
+
+  <footer>
+    <div class="wrap">© <span id="year"></span> Coach Yury. All rights reserved.</div>
+  </footer>
 </body>
 </html>
